@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHANEL | Page 3 - Perfumes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Georgia', serif; }
+        body { background-color: #f8f6f2; color: #141414; line-height: 1.6; }
+        header { background-color: #0b0b0b; color: #ffffff; padding: 22px 20px; text-align: center; border-bottom: 3px solid #c9a24d; }
+        header h1 { font-size: 36px; letter-spacing: 10px; font-weight: normal; margin-bottom: 12px; }
+        nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; }
+        nav ul li a { color: #e8e6e1; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; padding-bottom: 4px; }
+        nav ul li a:hover, nav ul li a.active { color: #c9a24d; border-bottom: 1px solid #c9a24d; }
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        .section-title { text-align: center; font-size: 26px; letter-spacing: 4px; font-weight: normal; text-transform: uppercase; margin-bottom: 35px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+        .card { background-color: #ffffff; border: 1px solid #e3ddd0; padding: 20px; text-align: center; }
+        .card img { width: 100%; height: 220px; object-fit: cover; margin-bottom: 14px; }
+        .card h3 { font-size: 17px; letter-spacing: 1.5px; font-weight: normal; margin-bottom: 6px; }
+        .notes { font-size: 13px; color: #666666; margin-bottom: 8px; }
+        .price { color: #9e7928; font-size: 16px; font-weight: bold; margin-bottom: 15px; }
+        .btn { display: inline-block; background-color: #0b0b0b; color: #c9a24d; padding: 10px 22px; text-decoration: none; font-size: 11px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; border: 1px solid #0b0b0b; }
+        .btn:hover { background-color: #c9a24d; color: #0b0b0b; }
+        footer { background-color: #0b0b0b; color: #b8b5ae; text-align: center; padding: 25px; margin-top: 60px; font-size: 12px; letter-spacing: 1.5px; border-top: 2px solid #c9a24d; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHANEL</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Perfumes</a></li>
+                <li><a href="chanel-no5.html">N°5</a></li>
+                <li><a href="bleu-de-chanel.html">Bleu</a></li>
+                <li><a href="coco-mademoiselle.html">Coco</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Perfume Collection</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=500&q=80" alt="Chanel No 5">
+                <h3>CHANEL N°5</h3>
+                <p class="notes">Floral Aldehyde • 100ml</p>
+                <p class="price">₱8,500.00</p>
+                <a href="chanel-no5.html" class="btn">View Details</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=500&q=80" alt="Bleu de Chanel">
+                <h3>BLEU DE CHANEL</h3>
+                <p class="notes">Woody Aromatic • 100ml</p>
+                <p class="price">₱7,800.00</p>
+                <a href="bleu-de-chanel.html" class="btn">View Details</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=500&q=80" alt="Coco Mademoiselle">
+                <h3>COCO MADEMOISELLE</h3>
+                <p class="notes">Amber Floral • 100ml</p>
+                <p class="price">₱8,200.00</p>
+                <a href="coco-mademoiselle.html" class="btn">View Details</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=500&q=80" alt="Chance Eau Tendre">
+                <h3>CHANCE EAU TENDRE</h3>
+                <p class="notes">Floral Fruity • 100ml</p>
+                <p class="price">₱7,500.00</p>
+                <a href="contact.html" class="btn">Order Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CHANEL Fragrance Boutique. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
